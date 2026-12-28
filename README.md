@@ -1,0 +1,18 @@
+# Monke Recoil
+
+A monke game for Quest. Swing around, shoot, mine crystals, and don't get caught by Subject One.
+
+## [Download the game (version 0.14)](https://github.com/bryanbr0thesigma-droid/monke-recoil/raw/main/monke-recoil.apk)
+
+![Subject One crawling through a vent](picture.png)
+
+## How to install
+
+1. Turn on developer mode for your headset in the Meta Horizon phone app.
+2. Install [SideQuest](https://sidequestvr.com) on a computer and plug in the headset.
+3. Drag `monke-recoil.apk` into SideQuest.
+4. In the headset, open your apps and look under Unknown Sources.
+
+To play together, everyone needs the same version.
+
+This is an early test version. Some sounds were made with [ElevenLabs](https://elevenlabs.io).
