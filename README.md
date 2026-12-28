@@ -2,7 +2,7 @@
 
 A monke game for Quest. Swing around, shoot, mine crystals, and don't get caught by Subject One.
 
-## [Download the game (version 0.18.2)](https://github.com/bryanbr0thesigma-droid/monke-recoil/raw/main/monke-recoil.apk)
+## [Download the game (version 0.24.1)](https://github.com/bryanbr0thesigma-droid/monke-recoil/raw/main/monke-recoil.apk)
 
 ![Subject One crawling through a vent](picture.png)
 
