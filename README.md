@@ -2,7 +2,7 @@
 
 A monke game for Quest. Swing around, shoot, mine crystals, and don't get caught by Subject One.
 
-## [Download the game (version 0.40)](https://github.com/bryanbr0thesigma-droid/monke-recoil/raw/main/monke-recoil.apk)
+## [Download the game (version 0.41)](https://github.com/bryanbr0thesigma-droid/monke-recoil/raw/main/monke-recoil.apk)
 
 ![Subject One crawling through a vent](picture.png)
 
@@ -15,4 +15,4 @@ A monke game for Quest. Swing around, shoot, mine crystals, and don't get caught
 
 To play together, everyone needs the same version.
 
-This is an early test version. Some sounds were made with [ElevenLabs](https://elevenlabs.io). The arm movement follows [GorillaLocomotion](https://github.com/Another-Axiom/GorillaLocomotion) by Another Axiom (MIT licence, included in the game).
+This is an early test version. Some sounds were made with [ElevenLabs](https://elevenlabs.io). The arm movement follows [GorillaLocomotion](https://github.com/Another-Axiom/GorillaLocomotion) by Another Axiom (MIT licence, included in the game). The electric zaps are from "Electricity Sound Effects" by Erich Izdepski (digitl) on [OpenGameArt](https://opengameart.org), [CC-BY 3.0](https://creativecommons.org/licenses/by/3.0/), cut and mixed.
