@@ -2,12 +2,14 @@
 
 A monke game for Quest. Swing around, shoot, mine crystals, and don't get caught by Subject One.
 
-## [Download the game (version 0.51, Early Access)](https://github.com/bryanbr0thesigma-droid/monke-recoil/raw/main/monke-recoil.apk)
+## [Download the game (version 0.52, Early Access)](https://github.com/bryanbr0thesigma-droid/monke-recoil/raw/main/monke-recoil.apk)
 
 ![Subject One crawling through a vent](picture.png)
 
 ## New since 0.48
 
+- Subject One and Subject .5 look much better: real fur, cracked skin, broken claws.
+- In Be the Monster the round ends by itself when no real players are left.
 - Be the Monster now has two votes: first the map, then the gamemode.
 - Gamemodes: 1 Monster, 2 Monsters, Infection, Lights Out and Shapeshifter.
 - **Infection**: whoever gets killed comes back as a mini zombie.
